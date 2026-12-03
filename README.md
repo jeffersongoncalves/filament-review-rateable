@@ -1,6 +1,6 @@
 <div class="filament-hidden">
 
-<!-- banner: art/jeffersongoncalves-filament-review-rateable.png (generate via portfolio-banner skill) -->
+![Filament Review Rateable](https://raw.githubusercontent.com/jeffersongoncalves/filament-review-rateable/3.x/art/jeffersongoncalves-filament-review-rateable.png)
 
 </div>
 
