@@ -4,6 +4,7 @@ namespace JeffersonGoncalves\Filament\ReviewRateable\Tests\Fixtures;
 
 use Filament\Panel;
 use Filament\PanelProvider;
+use JeffersonGoncalves\Filament\ReviewRateable\ReviewRateablePlugin;
 
 class TestPanelProvider extends PanelProvider
 {
@@ -13,6 +14,8 @@ class TestPanelProvider extends PanelProvider
             ->default()
             ->id('admin')
             ->path('admin')
-            ->login();
+            ->login()
+            ->resources([ProductResource::class])
+            ->plugins([ReviewRateablePlugin::make()]);
     }
 }

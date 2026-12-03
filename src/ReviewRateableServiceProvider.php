@@ -11,8 +11,7 @@ class ReviewRateableServiceProvider extends PackageServiceProvider
     {
         $package
             ->name('filament-review-rateable')
-            ->hasConfigFile()
             ->hasViews()
-            ->hasMigrations();
+            ->hasTranslations();
     }
 }
