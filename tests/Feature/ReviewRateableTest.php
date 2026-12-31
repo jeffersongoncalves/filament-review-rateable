@@ -56,7 +56,7 @@ it('creates a review with ratings through the core API', function () {
             'approved' => true,
             'ratings' => ['overall' => 5, 'quality' => 4],
         ])
-        ->assertHasNoTableActionErrors();
+        ->assertHasNoFormErrors();
 
     $review = Review::with('ratings')->sole();
 
@@ -72,7 +72,7 @@ it('rejects ratings outside the configured range', function () {
             'department' => 'default',
             'ratings' => ['overall' => 9],
         ])
-        ->assertHasTableActionErrors(['ratings.overall']);
+        ->assertHasFormErrors(['ratings.overall']);
 
     expect(Review::count())->toBe(0);
 });
@@ -85,7 +85,7 @@ it('edits a review and keeps untouched ratings', function () {
             'review' => 'Better than expected',
             'ratings' => ['overall' => 5, 'price' => null],
         ])
-        ->assertHasNoTableActionErrors();
+        ->assertHasNoFormErrors();
 
     $review->refresh();
 
