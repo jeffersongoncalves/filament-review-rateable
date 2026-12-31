@@ -21,6 +21,14 @@ updates:
       actions-deps:
         patterns:
           - '*'
+        update-types:
+          - minor
+          - patch
+      actions-major:
+        patterns:
+          - '*'
+        update-types:
+          - major
 
   - package-ecosystem: composer
     directory: /
@@ -51,6 +59,14 @@ updates:
       actions-deps:
         patterns:
           - '*'
+        update-types:
+          - minor
+          - patch
+      actions-major:
+        patterns:
+          - '*'
+        update-types:
+          - major
 
   - package-ecosystem: composer
     directory: /
@@ -81,6 +97,14 @@ updates:
       actions-deps:
         patterns:
           - '*'
+        update-types:
+          - minor
+          - patch
+      actions-major:
+        patterns:
+          - '*'
+        update-types:
+          - major
 
   - package-ecosystem: composer
     directory: /
@@ -111,6 +135,14 @@ updates:
       actions-deps:
         patterns:
           - '*'
+        update-types:
+          - minor
+          - patch
+      actions-major:
+        patterns:
+          - '*'
+        update-types:
+          - major
 
   - package-ecosystem: composer
     directory: /
